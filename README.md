@@ -1,20 +1,20 @@
-# DNA Sequence Composition and Comparative Analysis Using Python
+# Comparative Analysis of Human Haemoglobin Transcripts Using Python
 
-## Overview
+## Project Overview
 
-This project explores the nucleotide composition of three human haemoglobin gene transcripts — **HBA1, HBA2 and HBB** — using Python-based sequence analysis.
+This project uses Python-based computational approaches to analyse and compare the nucleotide composition of three human haemoglobin reference mRNA transcripts: **HBA1, HBA2 and HBB**.
 
-The aim is to compare their sequence lengths, nucleotide frequencies and GC content using computational biology tools.
+Reference sequences were retrieved from the NCBI Nucleotide database and analysed to determine transcript length, individual nucleotide frequencies and GC content.
 
 ## Objectives
 
-- Retrieve human reference transcript sequences from NCBI.
-- Analyse nucleotide composition and sequence length.
-- Calculate GC content.
-- Compare sequence characteristics across HBA1, HBA2 and HBB.
-- Visualise findings using graphical representations.
+- Retrieve human haemoglobin reference transcript sequences from NCBI.
+- Calculate sequence length and nucleotide composition.
+- Determine GC content and individual nucleotide percentages.
+- Compare compositional characteristics across the three transcripts.
+- Visualise the results using Python.
 
-## Tools and Libraries
+## Tools and Technologies
 
 - Python
 - Google Colab
@@ -24,24 +24,16 @@ The aim is to compare their sequence lengths, nucleotide frequencies and GC cont
 
 ## Key Findings
 
-| Transcript | Sequence length | GC content |
-|---|---:|---:|
-| HBB | 628 nt | 51.27% |
-| HBA1 | 577 nt | 64.47% |
-| HBA2 | 576 nt | 64.41% |
+- HBA1 and HBA2 exhibited highly similar GC content.
+- HBB showed comparatively lower GC content.
+- Differences in individual nucleotide frequencies were observed between the alpha-globin and beta-globin transcripts.
 
-HBA1 and HBA2 showed similar sequence lengths and GC content, whereas HBB had a lower GC content.
+## Repository Contents
 
-## Data Source
+- `Sequence_analysis_using_Python.ipynb` – Complete Jupyter notebook containing sequence retrieval, analysis, comparative results and visualisations.
 
-Reference transcript sequences were retrieved from the NCBI Nucleotide database.
+## Conclusion
 
-## Scope and Limitations
+This project demonstrates the use of Python and computational biology libraries for retrieving, analysing and visualising biological sequence data.
 
-This project focuses on sequence-level compositional analysis of reference mRNA transcripts. It does not assess gene expression, protein function or disease-associated variants.
-
-## Author
-
-Akshatha Prasad
-
-MSc Biomedical Sciences | BTech Biotechnology Engineering
+The analysis provides a comparative overview of nucleotide composition across selected human haemoglobin transcripts.
